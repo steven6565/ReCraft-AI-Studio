@@ -45,8 +45,14 @@ Artifact:
 ## GitHub Actions
 
 - Workflow: `.github/workflows/android.yml`
+- Run: `47065398746` — **completed / success** on commit `645b632`.
 - Command: `./gradlew assembleDebug --stacktrace`
-- Status for the final v1.5 commit: recorded in the release notes after the run.
+- Artifact: `recraft-debug-apk`
+- CI APK: 67,420,168 bytes
+- CI APK SHA-256: `494487f8e49a6283214d4deaea9c766c9df2a3ea31a20c1ac36d92cd53c18c33`
+- CI APK package/version: `com.recraft.aistudio` / `1.5.0` (versionCode `2`)
+- CI APK is signed with the CI-generated Android debug certificate.
+- The CI APK is the asset attached to the `v1.5.0` release.
 
 ## Not verified
 
