@@ -45,14 +45,16 @@ Artifact:
 ## GitHub Actions
 
 - Workflow: `.github/workflows/android.yml`
-- Run: `47065398746` — **completed / success** on commit `645b632`.
+- Run `47065398746` — **completed / success** on commit `645b632`.
+- Run `47065976552` — **completed / success** on commit `fe1ba68` (the tagged release commit).
 - Command: `./gradlew assembleDebug --stacktrace`
 - Artifact: `recraft-debug-apk`
-- CI APK: 67,420,168 bytes
-- CI APK SHA-256: `494487f8e49a6283214d4deaea9c766c9df2a3ea31a20c1ac36d92cd53c18c33`
+- First CI APK SHA-256: `494487f8e49a6283214d4deaea9c766c9df2a3ea31a20c1ac36d92cd53c18c33`
+- Release CI APK: 67,420,168 bytes
+- Release CI APK SHA-256: `62791c191a283a9354b6d80094b7b1ad2cb6065c26d5c24a0e0c649294027fb1`
 - CI APK package/version: `com.recraft.aistudio` / `1.5.0` (versionCode `2`)
 - CI APK is signed with the CI-generated Android debug certificate.
-- The CI APK is the asset attached to the `v1.5.0` release.
+- The release CI APK is attached to `v1.5.0` as `ReCraft-AI-Studio-v1.5.0.apk` and was re-downloaded from the public release URL; its SHA-256 matched.
 
 ## Not verified
 

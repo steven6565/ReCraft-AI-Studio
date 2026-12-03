@@ -16,6 +16,11 @@
 
 ## Remaining
 
-- Publish commit and tag `v1.5.0`, run GitHub Actions, attach APK to the release.
 - Physical-device and emulator testing are not available in this environment.
 - Sherpa-ONNX JNI inference and cloud AI planning remain future work (documented, not faked).
+
+## Published
+
+- Release: https://github.com/steven6565/ReCraft-AI-Studio/releases/tag/v1.5.0
+- APK: https://github.com/steven6565/ReCraft-AI-Studio/releases/download/v1.5.0/ReCraft-AI-Studio-v1.5.0.apk
+- SHA-256: `62791c191a283a9354b6d80094b7b1ad2cb6065c26d5c24a0e0c649294027fb1`
