@@ -24,8 +24,8 @@ Result: **BUILD SUCCESSFUL** (36 tasks executed).
 Artifact:
 
 - Path: `app/build/outputs/apk/debug/app-debug.apk`
-- Size: 67,890,928 bytes
-- SHA-256: `69fe2bcf141ffc587d4129916da57c3bcbb3dce7a44c7c8ed4a00d7b5383b82e`
+- Size: 67,894,556 bytes
+- SHA-256: `e8d4d464e2a87f190067c9a6d0f2301eb93d772c0749d91ffa2ac1e08348f782`
 - Package: `com.recraft.aistudio`
 - versionCode: `2`
 - versionName: `1.5.0`
@@ -46,7 +46,8 @@ Artifact:
 
 - Workflow: `.github/workflows/android.yml`
 - Run `47065398746` — **completed / success** on commit `645b632`.
-- Run `47065976552` — **completed / success** on commit `fe1ba68` (the tagged release commit).
+- Run `47065976552` — **completed / success** on commit `fe1ba68`.
+- Run `47067235638` — **completed / success** on commit `83f9c7d` (the final release build).
 - Command: `./gradlew assembleDebug --stacktrace`
 - Artifact: `recraft-debug-apk`
 - First CI APK SHA-256: `494487f8e49a6283214d4deaea9c766c9df2a3ea31a20c1ac36d92cd53c18c33`
