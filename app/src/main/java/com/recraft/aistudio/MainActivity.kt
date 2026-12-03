@@ -34,11 +34,15 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 val Bg = Color(0xFF060609)
 val Panel = Color(0xFF121218)
@@ -92,6 +96,7 @@ private fun ReCraftApp() {
     var message by remember { mutableStateOf<String?>(null) }
     val snackbar = remember { SnackbarHostState() }
     val job by ProcessingManager.state.collectAsStateWithLifecycle()
+    val scope = rememberCoroutineScope()
 
     LaunchedEffect(Unit) {
         projects = store.recoverInterrupted()
@@ -119,15 +124,18 @@ private fun ReCraftApp() {
                 Intent.FLAG_GRANT_READ_URI_PERMISSION
             )
         }
-        runCatching { store.create(uri) }
-            .onSuccess { project ->
+        message = "Reading video metadata…"
+        scope.launch {
+            val result = withContext(Dispatchers.IO) { runCatching { store.create(uri) } }
+            result.onSuccess { project ->
                 projects = store.all()
                 activeId = project.id
                 screen = Screen.SETUP
-            }
-            .onFailure { error ->
+                message = "Imported ${project.name}"
+            }.onFailure { error ->
                 message = "Import failed: ${error.message ?: "unsupported video"}"
             }
+        }
     }
     val newProject = { picker.launch(arrayOf("video/*")) }
 
@@ -160,6 +168,9 @@ private fun ReCraftApp() {
                     onNew = { newProject() },
                     onOpen = { project -> activeId = project.id; screen = Screen.SETUP },
                     onDelete = { project ->
+                        if (job.running && job.project?.id == project.id) {
+                            ProcessingManager.cancel()
+                        }
                         store.delete(project.id)
                         projects = store.all()
                         if (activeId == project.id) activeId = null

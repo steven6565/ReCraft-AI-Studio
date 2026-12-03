@@ -23,4 +23,4 @@
 
 - Release: https://github.com/steven6565/ReCraft-AI-Studio/releases/tag/v1.5.0
 - APK: https://github.com/steven6565/ReCraft-AI-Studio/releases/download/v1.5.0/ReCraft-AI-Studio-v1.5.0.apk
-- SHA-256: `62791c191a283a9354b6d80094b7b1ad2cb6065c26d5c24a0e0c649294027fb1`
+- The exact SHA-256 and build run are recorded in the release notes.
