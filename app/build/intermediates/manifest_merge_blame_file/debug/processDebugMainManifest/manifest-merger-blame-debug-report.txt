@@ -1,0 +1,128 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.recraft.aistudio"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:2:5-67
+11-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:2:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->[androidx.media3:media3-common:1.5.1] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/966b39904d6a9d2bca4d31068d32274a/transformed/media3-common-1.5.1/AndroidManifest.xml:22:5-79
+12-->[androidx.media3:media3-common:1.5.1] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/966b39904d6a9d2bca4d31068d32274a/transformed/media3-common-1.5.1/AndroidManifest.xml:22:22-76
+13
+14    <permission
+14-->[androidx.core:core:1.13.1] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/13e9fb277ffa55e2efebcc807dbc59f8/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+15        android:name="com.recraft.aistudio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.13.1] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/13e9fb277ffa55e2efebcc807dbc59f8/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.13.1] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/13e9fb277ffa55e2efebcc807dbc59f8/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.recraft.aistudio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.13.1] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/13e9fb277ffa55e2efebcc807dbc59f8/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.13.1] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/13e9fb277ffa55e2efebcc807dbc59f8/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:3:5-7:19
+21        android:allowBackup="false"
+21-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:3:89-116
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.13.1] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/13e9fb277ffa55e2efebcc807dbc59f8/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:label="ReCraft AI Studio"
+25-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:3:55-88
+26        android:supportsRtl="true"
+26-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:3:117-143
+27        android:theme="@style/Theme.ReCraft" >
+27-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:3:18-54
+28        <activity
+28-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:4:9-6:20
+29            android:name="com.recraft.aistudio.MainActivity"
+29-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:4:19-47
+30            android:exported="true" >
+30-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:4:48-71
+31            <intent-filter>
+31-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:5:13-154
+32                <action android:name="android.intent.action.MAIN" />
+32-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:5:28-79
+32-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:5:36-77
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:5:79-138
+34-->/data/user/0/ai.antigem/files/home/projects/ReCraft-AI-Studio/app/src/main/AndroidManifest.xml:5:89-136
+35            </intent-filter>
+36        </activity>
+37
+38        <provider
+38-->[androidx.emoji2:emoji2:1.3.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/bd6f95dcd6c1f117cf0bf309e8404f93/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+39            android:name="androidx.startup.InitializationProvider"
+39-->[androidx.emoji2:emoji2:1.3.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/bd6f95dcd6c1f117cf0bf309e8404f93/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+40            android:authorities="com.recraft.aistudio.androidx-startup"
+40-->[androidx.emoji2:emoji2:1.3.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/bd6f95dcd6c1f117cf0bf309e8404f93/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+41            android:exported="false" >
+41-->[androidx.emoji2:emoji2:1.3.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/bd6f95dcd6c1f117cf0bf309e8404f93/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+42            <meta-data
+42-->[androidx.emoji2:emoji2:1.3.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/bd6f95dcd6c1f117cf0bf309e8404f93/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+43                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+43-->[androidx.emoji2:emoji2:1.3.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/bd6f95dcd6c1f117cf0bf309e8404f93/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+44                android:value="androidx.startup" />
+44-->[androidx.emoji2:emoji2:1.3.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/bd6f95dcd6c1f117cf0bf309e8404f93/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+45            <meta-data
+45-->[androidx.lifecycle:lifecycle-process:2.8.7] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/827890458e7205a872658023ca1cc1c7/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+46                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+46-->[androidx.lifecycle:lifecycle-process:2.8.7] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/827890458e7205a872658023ca1cc1c7/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+47                android:value="androidx.startup" />
+47-->[androidx.lifecycle:lifecycle-process:2.8.7] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/827890458e7205a872658023ca1cc1c7/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+48            <meta-data
+48-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+49                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+49-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+50                android:value="androidx.startup" />
+50-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+51        </provider>
+52
+53        <receiver
+53-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+54            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+54-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+55            android:directBootAware="false"
+55-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+56            android:enabled="true"
+56-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+57            android:exported="true"
+57-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+58            android:permission="android.permission.DUMP" >
+58-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+59            <intent-filter>
+59-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+60                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+60-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+60-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+61            </intent-filter>
+62            <intent-filter>
+62-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+63                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+63-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+63-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+64            </intent-filter>
+65            <intent-filter>
+65-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+66                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+66-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+66-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+67            </intent-filter>
+68            <intent-filter>
+68-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+69                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+69-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+69-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/ai.antigem/files/home/.gradle/caches/8.11.1/transforms/baf6556ac6d559bdb3ac65e7be4aba4e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+70            </intent-filter>
+71        </receiver>
+72    </application>
+73
+74</manifest>
