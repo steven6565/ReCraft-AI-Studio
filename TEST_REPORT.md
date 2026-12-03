@@ -5,25 +5,48 @@ Date: 2026-12-03
 ## v1.5 audit
 
 - Existing v1.0 source audited: only in-memory `Uri` state existed; there was no persistent project ID, Start Project action, processing job, or export path.
-- PeakCut reference cloned and inspected at commit `9bfd8818ed2399b580c5a0d499a5288d94afe7b9`.
+- PeakCut cloned and inspected at commit `9bfd8818ed2399b580c5a0d499a5288d94afe7b9`.
 - Existing Git remote confirmed as `https://github.com/steven6565/ReCraft-AI-Studio.git`; it was not replaced with PeakCut upstream.
 
-## Build verification
+## Local build (actually performed)
 
-- GitHub Actions workflow `Android APK` run `47051757370` completed successfully on `main`.
-- Command executed by CI: `./gradlew assembleDebug --stacktrace`
-- Artifact: `recraft-debug-apk`
-- APK: `app-debug.apk`, size 61,290,165 bytes
-- APK uploaded as a pre-release asset for tag `v1.0.0`.
-- Direct APK download: https://github.com/steven6565/ReCraft-AI-Studio/releases/download/v1.0.0/ReCraft-AI-Studio-v1.0.0-debug.apk
+Environment: Android/Termux ARM64, JDK 21, Android SDK platform 35, build-tools 34.0.0, Gradle 8.11.1, AGP 8.7.3, Kotlin 2.0.21.
 
-## What was actually verified
+Command:
 
-- Kotlin/Compose source compiles with Java 17 target.
-- Android resources merge and the debug APK is packaged by Gradle/AGP.
-- CI artifact contains the generated APK.
-- GitHub Release `v1.0.0` was created as a pre-release and the APK asset uploaded successfully.
-- v1.5 source changes have not yet been built.
+```bash
+./gradlew clean assembleDebug \
+  -Pandroid.aapt2FromMavenOverride=/data/user/0/ai.antigem/files/usr/bin/aapt2
+```
+
+Result: **BUILD SUCCESSFUL** (36 tasks executed).
+
+Artifact:
+
+- Path: `app/build/outputs/apk/debug/app-debug.apk`
+- Size: 67,890,928 bytes
+- SHA-256: `69fe2bcf141ffc587d4129916da57c3bcbb3dce7a44c7c8ed4a00d7b5383b82e`
+- Package: `com.recraft.aistudio`
+- versionCode: `2`
+- versionName: `1.5.0`
+- minSdk: 29
+- targetSdk: 35
+
+## Artifact checks (actually performed)
+
+- `unzip -t` → zip integrity OK.
+- `apksigner verify --print-certs` → APK is signed with the Android debug certificate (`CN=Android Debug`).
+- `./gradlew lintDebug` → **BUILD SUCCESSFUL**, 0 lint errors.
+- `aapt2 dump badging` → package, version, label and permissions confirmed.
+- `aapt2 dump xmltree` → `ProcessingService` present, `exported=false`, `foregroundServiceType=0x1` (dataSync).
+- Secret scan of the repository → no GitHub token, API key or private key found.
+- Repository did not contain the model archives or any API keys.
+
+## GitHub Actions
+
+- Workflow: `.github/workflows/android.yml`
+- Command: `./gradlew assembleDebug --stacktrace`
+- Status for the final v1.5 commit: recorded in the release notes after the run.
 
 ## Not verified
 
@@ -34,9 +57,11 @@ No physical device or emulator test was performed in this environment. The follo
 - Portrait, landscape, short, long, 720p, 1080p and 4K video tests
 - Audio-format and no-audio tests
 - Corrupted-file handling
+- Scene analysis accuracy on real footage
 - Export, cancel, restart recovery and low-storage tests
-- Offline operation on device
+- Notification permission and foreground-service behaviour on Android 13–15
+- Offline operation on a device
 
 ## Known limitation
 
-The v1.5 source is an in-progress native rebuild. See `KNOWN_LIMITATIONS.md` for the exact feature status.
+Sherpa-ONNX JNI inference is not bundled. The model manager downloads and validates the real PeakCut-compatible model packages but does not run transcription. See `KNOWN_LIMITATIONS.md`.
